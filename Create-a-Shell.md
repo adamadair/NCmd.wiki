@@ -45,4 +45,13 @@ If you don't like the 'Do_' way of naming your methods, you can use the `CmdComm
         {
             Console.WriteLine(DateTime.Now.ToShortDateString());    
         }
+
+In both the methods of adding commands the string argument for the backing method is required.
+
+## Starting the shell
+To start the shell to begin accepting user input instantiate your shell object and call the `CmdLoop()` method:
+
+        var myShell = new MyShell();
+        myShell.CmdLoop();
+
 ## Exiting the shell
