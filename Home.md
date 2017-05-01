@@ -3,7 +3,7 @@
 NCmd was created to provide a simple framework for writing line-oriented command interpreters. Inspired by the Python cmd library, NCmd is intended to make it easier to develop .NET/Mono console projects.
 
 ## Getting NCmd
-The easiest way is getting NCmd into a Visual Studio or Monodevelop project would be to using [NuGet](https://www.nuget.org/packages/NCmd.dll/1.0.1)
+The easiest way is getting NCmd into a Visual Studio or Monodevelop project would be to using [NuGet](https://www.nuget.org/packages/NCmd/)
 
 You could also check out the [Releases](https://github.com/adamadair/NCmd/releases) page.
 
